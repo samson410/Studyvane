@@ -1,0 +1,15 @@
+{
+  "institution": "Adekunle Ajasin University, Akungba-Akoko (AAUA)",
+  "faculties": [
+    { "name": "Faculty of Administration and Management Sciences", "departments": ["Accounting", "Banking and Finance", "Business Administration", "Public Administration"] },
+    { "name": "Faculty of Agriculture", "departments": ["Agricultural Economics", "Agricultural Extension and Rural Development", "Agronomy", "Animal Science", "Fisheries and Aquaculture", "Food Science and Technology", "Forestry and Wildlife Management"] },
+    { "name": "Faculty of Allied Health Sciences", "departments": ["Medical Laboratory Science", "Nursing Science", "Public Health"] },
+    { "name": "Faculty of Arts", "departments": ["English Studies", "History and International Studies", "Linguistics", "Linguistics/Yoruba", "Performing Arts", "Philosophy", "Religion and African Culture", "Yoruba"] },
+    { "name": "Faculty of Computing", "departments": ["Computer Science", "Cyber Security", "Data Science and Artificial Intelligence", "Information and Communication Technology", "Information Systems", "Software Engineering"] },
+    { "name": "Faculty of Education", "departments": ["Adult Education", "Biology Education", "Chemistry Education", "Computer Science Education", "Early Childhood Education", "Economics Education", "Educational Management", "English Education", "Geography Education", "Guidance and Counselling", "Health Education", "History Education", "Human Kinetics Education", "Integrated Science Education", "Library and Information Studies", "Mathematics Education", "Physics Education", "Political Science Education", "Religious Education", "Social Studies Education", "Technical Education", "Yoruba Education"] },
+    { "name": "Faculty of Environmental Design and Management", "departments": ["Architecture", "Estate Management", "Surveying and Geoinformatics", "Urban and Regional Planning"] },
+    { "name": "Faculty of Law", "departments": ["Law"] },
+    { "name": "Faculty of Science", "departments": ["Animal and Environmental Biology", "Applied Geophysics", "Biochemistry", "Chemistry", "Geology", "Industrial Chemistry", "Industrial Mathematics", "Mathematics", "Microbiology", "Physics and Electronics", "Plant Science and Biotechnology"] },
+    { "name": "Faculty of Social Sciences", "departments": ["Criminology and Security Studies", "Economics", "Geography and Planning Sciences", "Mass Communication", "Political Science", "Pure and Applied Psychology", "Sociology"] }
+  ]
+}
